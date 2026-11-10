@@ -1,7 +1,7 @@
 "use client";
 
 import { createColumnHelper } from "@tanstack/react-table";
-import { DataTableFeatures } from "./data-table-features";
+import { DataTableFeatures } from "../../components/data-table-features";
 import { cn } from "cn";
 import {
   DropdownMenu,

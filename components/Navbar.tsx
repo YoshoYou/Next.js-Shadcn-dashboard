@@ -50,9 +50,9 @@ const Navbar = () => {
         {/* USER MENU  */}
         <DropdownMenu>
           <DropdownMenuTrigger>
-            <Avatar>
-              <AvatarImage src="" />
-              <AvatarFallback>CN</AvatarFallback>
+            <Avatar className="">
+              <AvatarImage src="/images/image-1.jpg"></AvatarImage>
+              <AvatarFallback>Aya</AvatarFallback>
             </Avatar>
           </DropdownMenuTrigger>
           <DropdownMenuContent>
