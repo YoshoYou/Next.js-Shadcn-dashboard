@@ -12,21 +12,25 @@ import {
 } from "@/components/ui/table";
 import { DataTableFeatures, features } from "./data-table-features";
 import { Button } from "@/components/ui/button";
+import { useRouter } from "next/navigation";
 
-interface DataTableProps<TData extends RowData> {
+interface DataTableProps<TData extends { id: string }> {
   columns: ColumnDef<DataTableFeatures, TData>[];
   data: TData[];
+  basePath?: string;
 }
 
-export function DataTable<TData extends RowData>({
+export function DataTable<TData extends { id: string }>({
   columns,
   data,
+  basePath,
 }: DataTableProps<TData>) {
   const table = useTable({
     features,
     data,
     columns,
   });
+  const router = useRouter();
 
   return (
     <div className="overflow-hidden rounded-md border">
@@ -52,6 +56,17 @@ export function DataTable<TData extends RowData>({
               <TableRow
                 key={row.id}
                 data-state={row.getIsSelected() && "selected"}
+                className={basePath ? "cursor-pointer" : undefined}
+                onClick={(e) => {
+                  if (!basePath) return;
+                  if (
+                    (e.target as HTMLElement).closest(
+                      "a,button,[role='menuitem']",
+                    )
+                  )
+                    return;
+                  router.push(`${basePath}/${row.original.id}`);
+                }}
               >
                 {row.getVisibleCells().map((cell) => (
                   <TableCell key={cell.id}>
@@ -92,29 +107,3 @@ export function DataTable<TData extends RowData>({
     </div>
   );
 }
-
-// return (
-//   <div>
-//     <div className="overflow-hidden rounded-md border">
-//       <Table>
-//         { // .... }
-//       </Table>
-//     </div>
-//     <div className="flex items-center justify-end space-x-2 py-4">
-//       <Button
-//         variant="outline"
-//         size="sm"
-//         onClick={() => table.previousPage()}
-//         disabled={!table.getCanPreviousPage()}
-//       >
-//         Previous
-//       </Button>
-//       <Button
-//         variant="outline"
-//         size="sm"
-//         onClick={() => table.nextPage()}
-//         disabled={!table.getCanNextPage()}
-//       >
-//         Next
-//       </Button>
-//     </div>

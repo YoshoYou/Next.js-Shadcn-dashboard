@@ -23,7 +23,7 @@ const TodoList = () => {
         <PopoverTrigger asChild>
           <Button className="w-full my-5">
             <CalendarIcon />
-            {date ? format(date, "YYY-MM-dd") : <span> Pick a date</span>}
+            {date ? format(date, "yyy-MM-dd") : <span> Pick a date</span>}
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-auto p-0 ">

@@ -1,12 +1,15 @@
-import type { Patient } from "@/types/patient";
-import data from "@/data/patients.json";
-
-const patients = data as Patient[];
+import type { Bundle, Patient } from "fhir/r4";
+import bundleData from "@/data/fhir-patients.json";
 
 export async function getPatients(): Promise<Patient[]> {
-  return patients;
+  const bundle = bundleData as unknown as Bundle;
+
+  return (bundle.entry ?? [])
+    .map((e) => e.resource)
+    .filter((r): r is Patient => r?.resourceType === "Patient");
 }
 
 export async function getPatientById(id: string): Promise<Patient | undefined> {
+  const patients = await getPatients();
   return patients.find((p) => p.id === id);
 }
