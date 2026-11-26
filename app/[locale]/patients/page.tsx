@@ -1,7 +1,8 @@
+import { DataTable } from "@/components/data-table";
 import { getPatients } from "@/lib/data/patients";
-import { DataTable } from "../../components/data-table";
-import { columns } from "./columns";
+
 import { toPatientRow } from "@/lib/fhir-helpers";
+import { columns } from "./columns";
 
 export default async function PatientsPage() {
   const patients = await getPatients();

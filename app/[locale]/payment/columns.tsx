@@ -1,4 +1,7 @@
+"use client";
+
 import { createColumnHelper } from "@tanstack/react-table";
+import { DataTableFeatures } from "../../../components/data-table-features";
 import { cn } from "cn";
 import {
   DropdownMenu,
@@ -9,30 +12,24 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { MoreHorizontal } from "lucide-react";
-import { DataTableFeatures } from "../../components/data-table-features";
-import type { PatientRow } from "@/types/patient";
-import Link from "next/link";
 
 // This type is used to define the shape of our data.
 // You can use a Zod schema here if you want.
-type Patients = PatientRow;
+export type Payment = {
+  id: string;
+  name: string;
+  amount: number;
+  status: "pending" | "processing" | "success" | "failed";
+  email: string;
+};
 
-const columnHelper = createColumnHelper<DataTableFeatures, Patients>();
+const columnHelper = createColumnHelper<DataTableFeatures, Payment>();
 
 export const columns = columnHelper.columns([
-  columnHelper.accessor("id", {
-    header: "ID",
-  }),
   columnHelper.accessor("name", {
     header: () => <div className="pl-2">Name</div>,
     cell: ({ row }) => {
-      return (
-        <div className="pl-2">
-          <Link href={`/patients/${row.original.id}`}>
-            {row.getValue("name")}
-          </Link>
-        </div>
-      );
+      return <div className="pl-2">{row.getValue("name")}</div>;
     },
   }),
   columnHelper.accessor("status", {
@@ -42,11 +39,15 @@ export const columns = columnHelper.columns([
       return (
         <div
           className={cn(
-            "font-medium w-fit px-4 flex! justify-center! items-center! text-center!",
-            status === "inactive" &&
+            "font-medium w-fit px-4",
+            status === "failed" &&
               "bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400 border border-red-200 dark:border-red-800",
-            status === "active" &&
+            status === "success" &&
               "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 border border-green-200 dark:border-green-800",
+            status === "pending" &&
+              "bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400 border border-amber-200 dark:border-amber-800",
+            status === "processing" &&
+              "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 border border-blue-200 dark:border-blue-800",
           )}
         >
           {row.getValue("status")}
@@ -54,28 +55,11 @@ export const columns = columnHelper.columns([
       );
     },
   }),
-  columnHelper.accessor("gender", {
-    header: "Gender",
-    cell: ({ row }) => {
-      const gender = row.getValue("gender");
-      return (
-        <div
-          className={cn(
-            "font-medium w-fit px-4",
-            gender === "female" &&
-              "bg-pink-100 text-pink-700 dark:bg-pink-900/30 dark:text-pink-400 border border-pink-200 dark:border-pink-800",
-            gender === "male"
-              ? "bg-gray-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 border border-blue-200 dark:border-blue-800"
-              : "bg-gray-100 text-gray-700 dark:bg-gray-900/30 dark:text-gray-400 border border-gray-200 dark:border-gray-800",
-          )}
-        >
-          {row.getValue("gender")}
-        </div>
-      );
-    },
+  columnHelper.accessor("email", {
+    header: "Email",
   }),
-  columnHelper.accessor("phone", {
-    header: "Phone",
+  columnHelper.accessor("amount", {
+    header: "Amount",
   }),
 
   columnHelper.display({

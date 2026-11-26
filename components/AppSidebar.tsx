@@ -30,7 +30,6 @@ import {
   Heart,
 } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -43,6 +42,7 @@ import {
   CollapsibleTrigger,
 } from "./ui/collapsible";
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
+import { Link } from "@/i18n/routing";
 
 const AppSidebar = () => {
   const sidebarItems = [
