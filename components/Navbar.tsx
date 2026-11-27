@@ -14,6 +14,7 @@ import {
 import { Button } from "./ui/button";
 import { useTheme } from "next-themes";
 import { SidebarTrigger, useSidebar } from "./ui/sidebar";
+import LanguageSwitcher from "./languageSwitcher";
 const Navbar = () => {
   const { setTheme } = useTheme();
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
@@ -26,6 +27,7 @@ const Navbar = () => {
       {/* RIGHT */}
       <div className="flex items-center gap-4">
         <Link href="/"></Link>
+        <LanguageSwitcher />
         {/* THEME MENU  */}
         <DropdownMenu>
           <DropdownMenuTrigger asChild>

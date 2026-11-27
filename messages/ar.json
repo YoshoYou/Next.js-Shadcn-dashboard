@@ -1,6 +1,31 @@
 {
-    "HomePage":{
-        "title":"مرحبا بك في موقعنا",
-        "description":"هذا التطبيق يدعم اللغتين العربية والانكليزية"
-    }
+  "HomePage": {
+    "title": "مرحبا بك في موقعنا",
+    "description": "هذا التطبيق يدعم اللغتين العربية والانكليزية"
+  },
+  "Patients": {
+    "title": "المرضى"
+  },
+  "Sidebar": {
+    "dashboard": "لوحة التحكم",
+    "patients": "المرضى",
+    "calendar": "التقويم",
+    "search": "بحث",
+    "settings": "الإعدادات",
+    "application": "التطبيق",
+    "projects": "المشاريع",
+    "addProject": "إضافة مشروع",
+    "seeAllProjects": "عرض جميع المشاريع",
+    "collapsible": "قابل للطي",
+    "nestedItems": "عناصر متداخلة",
+    "addCategory": "إضافة تصنيف",
+    "account": "الحساب",
+    "signOut": "تسجيل الخروج"
+  },
+  "Columns": {
+    "name":"الاسم",
+    "status":"الحالة",
+    "gender":" الجنس",
+    "phone":"رقم الهاتف"
+  }
 }

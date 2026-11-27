@@ -1,6 +1,31 @@
 {
-    "HomePage":{
-        "title":"welcome to our dashboard",
-        "description":"this application support both arabic & english languages"
-    }
+  "HomePage": {
+    "title": "welcome to our dashboard",
+    "description": "this application support both arabic & english languages"
+  },
+  "Patients": {
+    "title": "Patients"
+  },
+  "Sidebar": {
+    "dashboard": "Dashboard",
+    "patients": "Patients",
+    "calendar": "Calendar",
+    "search": "Search",
+    "settings": "Settings",
+    "application": "Application",
+    "projects": "Projects",
+    "addProject": "Add a project",
+    "seeAllProjects": "See all projects",
+    "collapsible": "Collapsible",
+    "nestedItems": "Nested Items",
+    "addCategory": "Add category",
+    "account": "Account",
+    "signOut": "Sign out"
+  },
+    "Columns": {
+    "name":"Name",
+    "status":"Status",
+    "gender":"Gender",
+    "phone":"Phone"
+  }
 }

@@ -43,37 +43,42 @@ import {
 } from "./ui/collapsible";
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
 import { Link } from "@/i18n/routing";
+import { getLocale, getTranslations } from "next-intl/server";
 
-const AppSidebar = () => {
+const AppSidebar = async () => {
+  const locale = await getLocale();
+  const t = await getTranslations("Sidebar");
+
+  const side: "left" | "right" = locale === "ar" ? "right" : "left";
   const sidebarItems = [
     {
-      title: "Dashboard",
+      title: t("dashboard"),
       url: "/",
       icon: HomeIcon,
     },
     {
-      title: "Patients",
+      title: t("patients"),
       url: "/patients",
       icon: Heart,
     },
     {
-      title: "Calendar",
+      title: t("calendar"),
       url: "/",
       icon: Calendar,
     },
     {
-      title: "Search",
+      title: t("search"),
       url: "/",
       icon: Search,
     },
     {
-      title: "Settings",
+      title: t("settings"),
       url: "/",
       icon: Settings,
     },
   ];
   return (
-    <Sidebar collapsible="icon">
+    <Sidebar collapsible="icon" side={side}>
       <SidebarHeader className="py-4">
         <SidebarMenu>
           <SidebarMenuItem>
@@ -92,7 +97,7 @@ const AppSidebar = () => {
       <SidebarSeparator />
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Application</SidebarGroupLabel>
+          <SidebarGroupLabel>{t("application")}</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {sidebarItems.map((item) => (
@@ -112,9 +117,9 @@ const AppSidebar = () => {
           </SidebarGroupContent>
         </SidebarGroup>
         <SidebarGroup>
-          <SidebarGroupLabel>Projects</SidebarGroupLabel>
+          <SidebarGroupLabel>{t("projects")}</SidebarGroupLabel>
           <SidebarGroupAction>
-            <Plus /> <span className="sr-only">Add Project</span>
+            <Plus className="sr-only" /> <span className="sr-only"> {t("addProject")}</span>
           </SidebarGroupAction>
           <SidebarGroupContent>
             <SidebarMenu>
@@ -122,7 +127,7 @@ const AppSidebar = () => {
                 <SidebarMenuButton asChild>
                   <Link href="/">
                     <Projector />
-                    See all projects
+                    {t("seeAllProjects")}
                   </Link>
                 </SidebarMenuButton>
               </SidebarMenuItem>
@@ -132,7 +137,7 @@ const AppSidebar = () => {
                 <SidebarMenuButton asChild>
                   <Link href="/">
                     <Plus />
-                    Add a project
+                    {t("addProject")}
                   </Link>
                 </SidebarMenuButton>
               </SidebarMenuItem>
@@ -143,8 +148,8 @@ const AppSidebar = () => {
           <SidebarGroup>
             <SidebarGroupLabel asChild>
               <CollapsibleTrigger>
-                Collapsable
-                <ChevronDownIcon className="ml-auto cursor-pointer transition-transform group-data-[state=open]/collapsible:rotate-180" />
+                {t("collapsible")}
+                <ChevronDownIcon className="ms-auto cursor-pointer transition-transform group-data-[state=open]/collapsible:rotate-180" />
               </CollapsibleTrigger>
             </SidebarGroupLabel>
 
@@ -156,7 +161,7 @@ const AppSidebar = () => {
                     <SidebarMenuButton asChild>
                       <Link href="/">
                         <Projector />
-                        See all projects
+                        {t("seeAllProjects")}
                       </Link>
                     </SidebarMenuButton>
                   </SidebarMenuItem>
@@ -166,7 +171,7 @@ const AppSidebar = () => {
                     <SidebarMenuButton asChild>
                       <Link href="/">
                         <Plus />
-                        Add a project
+                        {t("addProject")}
                       </Link>
                     </SidebarMenuButton>
                   </SidebarMenuItem>
@@ -178,7 +183,7 @@ const AppSidebar = () => {
 
         {/* NESTED  */}
         <SidebarGroup>
-          <SidebarGroupLabel>Nested Items</SidebarGroupLabel>
+          <SidebarGroupLabel>{t("nestedItems")}</SidebarGroupLabel>
 
           <SidebarGroupContent>
             <SidebarMenu>
@@ -186,7 +191,7 @@ const AppSidebar = () => {
                 <SidebarMenuButton asChild>
                   <Link href="/">
                     <Projector />
-                    See all projects
+                    {t("seeAllProjects")}
                   </Link>
                 </SidebarMenuButton>
                 <SidebarMenuSub>
@@ -194,7 +199,7 @@ const AppSidebar = () => {
                     <SidebarMenuSubButton asChild>
                       <Link href="/">
                         <Plus />
-                        Add project
+                        {t("addProject")}
                       </Link>
                     </SidebarMenuSubButton>
                   </SidebarMenuSubItem>
@@ -202,7 +207,7 @@ const AppSidebar = () => {
                     <SidebarMenuSubButton asChild>
                       <Link href="/">
                         <Plus />
-                        Add category
+                        {t("addCategory")}
                       </Link>
                     </SidebarMenuSubButton>
                   </SidebarMenuSubItem>
@@ -220,13 +225,13 @@ const AppSidebar = () => {
               <DropdownMenuTrigger asChild>
                 <SidebarMenuButton>
                   <User2 />
-                  John Doe <ChevronUp className="ml-auto" />
+                  John Doe <ChevronUp className="ms-auto" />
                 </SidebarMenuButton>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end">
-                <DropdownMenuItem>Account</DropdownMenuItem>
-                <DropdownMenuItem>settings</DropdownMenuItem>
-                <DropdownMenuItem>Sign out</DropdownMenuItem>
+              <DropdownMenuContent align={locale === "ar" ? "start" : "end"}>
+                <DropdownMenuItem>{t("account")}</DropdownMenuItem>
+                <DropdownMenuItem>{t("settings")}</DropdownMenuItem>
+                <DropdownMenuItem>{t("signOut")}</DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
           </SidebarMenuItem>
