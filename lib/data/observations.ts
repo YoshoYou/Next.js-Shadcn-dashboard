@@ -12,3 +12,10 @@ export async function getObservations(
       (b.effectiveDateTime ?? "").localeCompare(a.effectiveDateTime ?? ""),
     );
 }
+export async function getAllObservations(
+): Promise<Observation[]> {
+  const bundle = obsData as unknown as Bundle;
+  return (bundle.entry ?? [])
+    .map((m) => m.resource)
+    .filter((f): f is Observation => f?.resourceType === "Observation")
+}

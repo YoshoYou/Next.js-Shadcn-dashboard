@@ -1,19 +1,26 @@
 import { DataTable } from "@/components/data-table";
 import { columns } from "./columns";
-import { getObservations } from "@/lib/data/observations";
+import { getAllObservations, } from "@/lib/data/observations";
 import { toObservationRow } from "@/lib/fhir-helpers";
+import { Suspense } from "react";
 
-type pageProps = {
-  params: Promise<{ id: string }>;
-};
-export default async function Page({ params }: pageProps) {
-  const { id } = await params;
-
-  const observations = await getObservations(id);
+async function ObservationsContent(){
+  const observations = await getAllObservations();
   const row = observations.map(toObservationRow);
-  return (
+
+  return(
     <div>
       <DataTable columns={columns} data={row} />
     </div>
+  )
+}
+
+export default async function Page() {
+
+
+  return (
+<Suspense fallback={<div>Loading....</div>}>
+  <ObservationsContent/>
+</Suspense>
   );
 }

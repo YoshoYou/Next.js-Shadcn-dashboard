@@ -63,7 +63,7 @@ const AppSidebar = async () => {
     },
     {
       title: t("calendar"),
-      url: "/",
+      url: "/observations",
       icon: Calendar,
     },
     {
