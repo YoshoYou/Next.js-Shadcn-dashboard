@@ -1,5 +1,6 @@
-import type { Patient } from "fhir/r4";
+import type { Observation, Patient } from "fhir/r4";
 import type { PatientRow } from "@/types/patient";
+import { ObservationRow } from "@/types/observation";
 
 export function getDisplayName(p: Patient): string {
   const name = p.name?.find((n) => n.use === "official") ?? p.name?.[0];
@@ -49,4 +50,38 @@ export function getInitials(name: string): string {
   const words = name?.split(" ").filter(Boolean).slice(0, 2);
   const initials = words.map((w) => w[0]).join("");
   return initials || "?";
+}
+///// Observations
+
+export function getObservationName(o: Observation): string {
+  const obsName = o?.code?.coding?.[0]?.display ?? o?.code?.text ?? "Unknown";
+  return obsName;
+}
+export function formatDate(iso?: string): string {
+  if (!iso) return "-";
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "-";
+  return date.toLocaleDateString("en-GB");
+}
+export function getObservationText(o: Observation): string {
+  const valueQuantity = o?.valueQuantity;
+  const valueBoolean = o?.valueBoolean;
+  const valueString = o?.valueString;
+  if (valueString) return valueString;
+  if (valueBoolean!==undefined) return  valueBoolean=== true? "Yes":"No";
+    if(valueQuantity!==undefined) {
+      const value=valueQuantity?.value;
+      const unit=valueQuantity?.unit;
+      if(value !==undefined)
+        return unit? `${value} ${unit}`: `${value}` 
+    }
+    return "Unknown"
+}
+export function toObservationRow(o: Observation): ObservationRow {
+  return {
+    id: o.id ?? "",
+    date: formatDate(o.effectiveDateTime),
+    name: getObservationName(o),
+    result: getObservationText(o),
+  };
 }

@@ -66,9 +66,8 @@ export const columns = columnHelper.columns([
             "font-medium w-fit px-4",
             gender === "female" &&
               "bg-pink-100 text-pink-700 dark:bg-pink-900/30 dark:text-pink-400 border border-pink-200 dark:border-pink-800",
-            gender === "male"
-              ? "bg-gray-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 border border-blue-200 dark:border-blue-800"
-              : "bg-gray-100 text-gray-700 dark:bg-gray-900/30 dark:text-gray-400 border border-gray-200 dark:border-gray-800",
+            gender === "male" &&
+              "bg-gray-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 border border-blue-200 dark:border-blue-800"
           )}
         >
           {row.getValue("gender")}

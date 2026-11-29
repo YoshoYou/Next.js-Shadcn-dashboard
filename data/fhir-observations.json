@@ -1,0 +1,5155 @@
+{
+  "resourceType": "Bundle",
+  "type": "searchset",
+  "total": 185,
+  "entry": [
+    {
+      "fullUrl": "Observation/hr-1-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-1-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 69,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-1-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-1-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.3,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-1-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-1-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 87,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-1-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-1-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-1-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-1-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 76,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-1-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-1-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-2-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-2-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 80,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-2-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-2-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.4,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-2-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-2-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 103,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-2-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-2-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 39,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-2-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-2-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 102,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-2-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-2-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-3-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-3-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/3"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 90,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-3-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-3-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/3"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-3-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-3-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/3"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-3-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-3-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/3"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.3,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-3-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-3-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/3"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 63,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-3-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-3-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/3"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-4-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-4-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/4"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 106,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-4-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-4-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/4"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-4-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-4-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/4"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 85,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-4-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-4-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/4"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-4-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-4-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/4"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 85,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-4-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-4-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/4"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-5-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-5-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/5"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 107,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-5-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-5-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/5"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-5-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-5-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/5"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 64,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-5-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-5-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/5"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-5-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-5-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/5"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 81,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-5-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-5-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/5"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.2,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-6-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-6-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/6"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 56,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-6-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-6-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/6"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-6-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-6-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/6"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 101,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-6-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-6-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/6"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-6-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-6-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/6"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 92,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-6-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-6-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/6"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-7-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-7-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/7"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 87,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-7-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-7-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/7"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-7-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-7-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/7"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 94,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-7-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-7-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/7"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.2,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-7-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-7-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/7"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 109,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-7-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-7-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/7"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.3,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-8-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-8-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/8"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 60,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-8-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-8-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/8"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-8-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-8-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/8"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 80,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-8-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-8-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/8"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.4,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-8-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-8-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/8"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 97,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-8-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-8-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/8"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-9-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-9-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/9"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 99,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-9-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-9-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/9"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.2,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-9-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-9-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/9"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 67,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-9-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-9-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/9"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-9-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-9-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/9"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 56,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-9-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-9-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/9"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-10-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-10-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/10"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 73,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-10-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-10-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/10"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-10-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-10-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/10"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 108,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-10-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-10-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/10"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-10-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-10-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/10"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 103,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-10-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-10-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/10"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-11-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-11-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/11"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 74,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-11-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-11-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/11"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-11-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-11-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/11"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 62,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-11-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-11-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/11"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-11-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-11-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/11"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 61,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-11-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-11-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/11"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-12-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-12-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/12"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 99,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-12-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-12-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/12"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.3,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-12-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-12-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/12"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 94,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-12-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-12-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/12"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-12-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-12-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/12"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 62,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-12-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-12-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/12"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-13-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-13-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/13"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 61,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-13-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-13-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/13"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-13-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-13-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/13"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-13-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-13-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/13"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-13-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-13-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/13"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 82,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-13-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-13-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/13"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-14-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-14-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/14"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 68,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-14-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-14-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/14"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-14-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-14-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/14"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 104,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-14-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-14-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/14"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-14-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-14-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/14"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 93,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-14-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-14-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/14"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-15-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-15-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/15"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 77,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-15-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-15-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/15"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-15-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-15-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/15"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 62,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-15-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-15-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/15"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-15-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-15-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/15"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 91,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-15-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-15-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/15"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 39,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-16-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-16-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/16"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 78,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-16-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-16-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/16"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.2,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-16-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-16-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/16"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 79,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-16-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-16-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/16"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-16-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-16-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/16"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 59,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-16-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-16-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/16"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-17-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-17-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/17"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 109,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-17-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-17-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/17"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.4,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-17-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-17-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/17"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 64,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-17-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-17-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/17"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.2,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-17-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-17-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/17"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 71,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-17-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-17-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/17"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-18-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-18-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/18"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 101,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-18-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-18-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/18"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-18-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-18-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/18"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 66,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-18-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-18-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/18"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-18-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-18-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/18"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 84,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-18-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-18-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/18"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-19-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-19-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/19"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 77,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-19-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-19-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/19"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-19-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-19-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/19"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 91,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-19-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-19-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/19"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-19-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-19-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/19"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 81,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-19-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-19-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/19"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-20-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-20-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/20"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-20-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-20-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/20"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-20-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-20-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/20"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 85,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-20-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-20-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/20"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-20-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-20-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/20"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 68,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-20-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-20-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/20"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-21-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-21-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/21"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 78,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-21-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-21-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/21"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-21-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-21-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/21"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 68,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-21-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-21-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/21"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-21-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-21-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/21"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 107,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-21-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-21-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/21"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-22-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-22-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/22"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 106,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-22-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-22-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/22"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-22-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-22-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/22"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 69,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-22-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-22-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/22"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-22-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-22-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/22"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 83,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-22-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-22-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/22"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-23-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-23-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/23"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 109,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-23-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-23-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/23"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-23-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-23-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/23"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 100,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-23-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-23-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/23"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-23-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-23-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/23"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 86,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-23-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-23-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/23"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-24-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-24-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/24"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 58,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-24-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-24-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/24"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-24-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-24-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/24"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 80,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-24-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-24-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/24"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.3,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-24-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-24-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/24"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 108,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-24-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-24-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/24"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-25-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-25-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/25"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 87,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-25-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-25-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/25"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-25-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-25-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/25"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 90,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-25-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-25-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/25"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-25-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-25-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/25"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 81,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-25-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-25-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/25"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-26-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-26-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/26"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 95,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-26-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-26-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/26"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-26-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-26-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/26"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 57,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-26-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-26-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/26"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.5,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-26-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-26-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/26"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 95,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-26-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-26-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/26"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-27-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-27-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/27"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 96,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-27-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-27-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/27"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-27-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-27-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/27"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 110,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-27-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-27-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/27"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.9,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-27-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-27-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/27"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 89,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-27-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-27-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/27"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 38.4,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-28-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-28-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/28"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 58,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-28-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-28-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/28"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.6,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-28-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-28-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/28"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 89,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-28-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-28-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/28"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-28-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-28-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/28"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 96,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-28-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-28-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/28"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-29-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-29-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/29"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 107,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-29-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-29-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/29"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.3,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-29-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-29-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/29"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 74,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-29-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-29-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/29"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.7,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-29-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-29-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/29"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 86,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-29-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-29-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/29"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.1,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-30-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-30-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/30"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 77,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-30-0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-30-0",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/30"
+        },
+        "effectiveDateTime": "2026-11-10T09:30:00Z",
+        "valueQuantity": {
+          "value": 37.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-30-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-30-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/30"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 59,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-30-1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-30-1",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/30"
+        },
+        "effectiveDateTime": "2026-11-11T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.4,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/hr-30-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "hr-30-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/30"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 61,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/temp-30-2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "temp-30-2",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ],
+          "text": "Body temperature"
+        },
+        "subject": {
+          "reference": " Patient/30"
+        },
+        "effectiveDateTime": "2026-11-12T09:30:00Z",
+        "valueQuantity": {
+          "value": 36.8,
+          "unit": "°C",
+          "system": "http://unitsofmeasure.org",
+          "code": "Cel"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/edge-zero",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "edge-zero",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-13T09:30:00Z",
+        "valueQuantity": {
+          "value": 0,
+          "unit": "beats/minute",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/edge-nounit",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "edge-nounit",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-13T09:30:00Z",
+        "valueQuantity": {
+          "value": 80
+        }
+      }
+    },
+    {
+      "fullUrl": "Observation/edge-novalue",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "edge-novalue",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Heart rate"
+        },
+        "subject": {
+          "reference": " Patient/3"
+        },
+        "effectiveDateTime": "2026-11-13T09:30:00Z",
+        "valueQuantity": {}
+      }
+    },
+    {
+      "fullUrl": "Observation/edge-string",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "edge-string",
+        "status": "final",
+        "code": {
+          "text": "Skin examination"
+        },
+        "subject": {
+          "reference": " Patient/1"
+        },
+        "effectiveDateTime": "2026-11-13T10:00:00Z",
+        "valueString": "Mild redness on the left arm"
+      }
+    },
+    {
+      "fullUrl": "Observation/edge-bool",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "edge-bool",
+        "status": "final",
+        "code": {
+          "text": "Fasting"
+        },
+        "subject": {
+          "reference": " Patient/2"
+        },
+        "effectiveDateTime": "2026-11-13T10:00:00Z",
+        "valueBoolean": false
+      }
+    }
+  ]
+}
