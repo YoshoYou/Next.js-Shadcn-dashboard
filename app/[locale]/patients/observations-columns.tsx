@@ -37,7 +37,7 @@ export const columns = columnHelper.columns([
     },
   }),
   columnHelper.accessor("date", {
-    header: "date",
+    header: "Date",
     cell: ({ row }) => {
       return <div>{row.getValue("date")}</div>;
     },

@@ -15,8 +15,6 @@ export default async function Page({ params }: PageProps) {
     getPatientById(id),
     getObservations(id),
   ]);
-  console.log("patients data",patient)
-  console.log("observation data",observations)
   const rows = observations.map(toObservationRow);
   if (!patient) notFound();
   return (
