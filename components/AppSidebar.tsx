@@ -225,7 +225,7 @@ const AppSidebar = async () => {
               <DropdownMenuTrigger asChild>
                 <SidebarMenuButton>
                   <User2 />
-                  John Doe <ChevronUp className="ms-auto" />
+                  Aya jouney <ChevronUp className="ms-auto" />
                 </SidebarMenuButton>
               </DropdownMenuTrigger>
               <DropdownMenuContent align={locale === "ar" ? "start" : "end"}>
