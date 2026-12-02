@@ -1,29 +1,31 @@
 import type { Observation } from "fhir/r4";
 import { formatDate } from "./fhir-helpers";
+import { ObsCode } from "./codes";
 
-export type HeartRatePoint = {
+export type ObsPoint = {
   value: number;
   time: string;
   date: string;
+  unit?:string
 };
 
-export function getHeartRateSeries(obs: Observation[]) {
-  const heartRateCode = "8867-4";
-  const obsHeartRate = obs.filter((f) =>
-    f.code?.coding?.some((m) => m?.code === heartRateCode),
+export function getObsSeries(obs: Observation[],code:ObsCode) {
+  const filtered = obs.filter((f) =>
+    f.code?.coding?.some((m) => m?.code === code),
   );
-  const heartRate: HeartRatePoint[] = [];
-  obsHeartRate.forEach((m) => {
-    const heartValue = m.valueQuantity?.value ?? undefined;
-    const heartDate = m.effectiveDateTime ?? "";
-    if (heartValue !== undefined && heartDate)
-      heartRate.push({
-        value: heartValue,
-        time: heartDate,
-        date: formatDate(heartDate),
+  const valueArray: ObsPoint[] = [];
+  filtered.forEach((m) => {
+    const obsValue = m.valueQuantity?.value ?? undefined;
+    const obsDate = m.effectiveDateTime ?? "";
+    if (obsValue !== undefined && obsDate)
+      valueArray.push({
+        value: obsValue,
+        time: obsDate,
+        date: formatDate(obsDate),
+        unit:m.valueQuantity?.unit ?? undefined
       });
   });
-  return heartRate.sort(
+  return valueArray.sort(
     (a, b) => new Date(a.time).getTime() - new Date(b.time).getTime(),
   );
 }
