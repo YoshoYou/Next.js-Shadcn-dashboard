@@ -1,6 +1,7 @@
 import type { Observation, Patient } from "fhir/r4";
 import type { PatientRow } from "@/types/patient";
 import { ObservationRow } from "@/types/observation";
+import { CODES } from "./codes";
 
 export function getDisplayName(p: Patient): string {
   const name = p.name?.find((n) => n.use === "official") ?? p.name?.[0];
@@ -83,5 +84,6 @@ export function toObservationRow(o: Observation): ObservationRow {
     date: formatDate(o.effectiveDateTime),
     name: getObservationName(o),
     result: getObservationText(o),
+    codes: o?.code?.coding?.map((c) => c.code ?? "" ) ?? []
   };
 }

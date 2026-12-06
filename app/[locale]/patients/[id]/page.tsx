@@ -8,6 +8,7 @@ import { columns } from "../observations-columns";
 import { getObsSeries } from "@/lib/vitals";
 import { CODES } from "@/lib/codes";
 import VitalChart from "@/components/VitalChart";
+import ObservationsTable from "@/components/ObservationsTable";
 
 type PageProps = {
   params: Promise<{ id: string }>;
@@ -25,7 +26,7 @@ export default async function Page({ params }: PageProps) {
   return (
     <div className="flex flex-col px-4 gap-3">
       <PatientBanner patient={patient} />
-      <DataTable columns={columns} data={rows} />
+      <ObservationsTable rows={rows} />
       <VitalChart
         data={heartRateData}
         title="Heart Rate"

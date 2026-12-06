@@ -1,6 +1,8 @@
+
 export type ObservationRow={
     id:string;
     date:string,
     name:string,
-    result:string
+    result:string,
+    codes:string[],
 }
