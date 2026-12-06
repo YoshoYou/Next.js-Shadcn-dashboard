@@ -84,6 +84,7 @@ export function toObservationRow(o: Observation): ObservationRow {
     date: formatDate(o.effectiveDateTime),
     name: getObservationName(o),
     result: getObservationText(o),
+    time: o.effectiveDateTime ?? "", 
     codes: o?.code?.coding?.map((c) => c.code ?? "" ) ?? []
   };
 }

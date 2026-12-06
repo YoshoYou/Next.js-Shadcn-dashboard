@@ -5,4 +5,5 @@ export type ObservationRow={
     name:string,
     result:string,
     codes:string[],
+    time:string
 }
