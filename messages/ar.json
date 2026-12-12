@@ -23,9 +23,24 @@
     "signOut": "تسجيل الخروج"
   },
   "Columns": {
-    "name":"الاسم",
-    "status":"الحالة",
-    "gender":" الجنس",
-    "phone":"رقم الهاتف"
+    "name": "الاسم",
+    "status": "الحالة",
+    "gender": " الجنس",
+    "phone": "رقم الهاتف",
+    "result": "النتيجة",
+    "reset_date": "ضبط التاريخ",
+    "all_vital": "كل الاشارات الحيوية",
+    "all": "الكل",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "male": "ذكر",
+    "female": "أنثى",
+    "date": "التاريخ",
+    "next": "التالي",
+    "previous": "السابق",
+    "no_result": "لا توجد نتائج",
+    "heart_rate": " معدّل نبض القلب",
+    "temperature": "حرارة الجسم",
+    "temperature_range": "معدّل الحرارة"
   }
 }

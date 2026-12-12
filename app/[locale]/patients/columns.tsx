@@ -14,6 +14,7 @@ import { MoreHorizontal } from "lucide-react";
 import { DataTableFeatures } from "../../../components/data-table-features";
 import type { PatientRow } from "@/types/patient";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 // This type is used to define the shape of our data.
 // You can use a Zod schema here if you want.
@@ -21,12 +22,12 @@ type Patients = PatientRow;
 
 const columnHelper = createColumnHelper<DataTableFeatures, Patients>();
 
-export const columns = columnHelper.columns([
+export const getColumns =(t: ReturnType<typeof useTranslations>) => columnHelper.columns([
   columnHelper.accessor("id", {
     header: "ID",
   }),
   columnHelper.accessor("name", {
-    header: () => <div className="pl-2">Name</div>,
+    header: () => <div className="pl-2">{t("name")}</div>,
     cell: ({ row }) => {
       return (
         <div className="pl-2">
@@ -38,7 +39,7 @@ export const columns = columnHelper.columns([
     },
   }),
   columnHelper.accessor("status", {
-    header: () => <div className="">Status</div>,
+    header: () => <div className="">{t("status")}</div>,
     cell: ({ row }) => {
       const status = row.getValue("status");
       return (
@@ -57,7 +58,7 @@ export const columns = columnHelper.columns([
     },
   }),
   columnHelper.accessor("gender", {
-    header: "Gender",
+    header: () => <div className="">{t("gender")}</div>,
     cell: ({ row }) => {
       const gender = row.getValue("gender");
       return (
@@ -76,7 +77,7 @@ export const columns = columnHelper.columns([
     },
   }),
   columnHelper.accessor("phone", {
-    header: "Phone",
+    header: () => <div className="">{t("phone")}</div>,
   }),
 
   columnHelper.display({

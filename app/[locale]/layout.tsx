@@ -11,6 +11,7 @@ import { routing } from "@/i18n/routing";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { getMessages, setRequestLocale } from "next-intl/server";
+import DirectionWrapper from "@/components/DirectionWrpper";
 
 const changa = Changa({
   subsets: ["arabic", "latin"],
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
   description: "Created to view patients information and their status",
 };
 export function generateStaticParams() {
- return routing.locales.map((locale) => ({ locale })); 
+  return routing.locales.map((locale) => ({ locale }));
 }
 
 export default async function RootLayout({
@@ -46,11 +47,11 @@ export default async function RootLayout({
   const dir = locale === "ar" ? "rtl" : "ltr";
 
   const cookieStore = await cookies();
-  const defaultOpen=cookieStore.get("sidebar_state")?.value==="true"
+  const defaultOpen = cookieStore.get("sidebar_state")?.value === "true";
 
   return (
     <html lang={locale} dir={dir} className={changa.variable}>
-      <body className={cn("h-full", /* بقية كلاساتك الحالية */)}>
+      <body className={cn("h-full" /* بقية كلاساتك الحالية */)}>
         <NextIntlClientProvider messages={messages}>
           {/* ضع AppSidebar و children هنا كما هي */}
           <ThemeProvider
@@ -64,8 +65,9 @@ export default async function RootLayout({
 
               <main className="w-full">
                 <Navbar />
-
-                <div className="px-4">{children}</div>
+                <DirectionWrapper>
+                  <div className="px-4">{children}</div>
+                </DirectionWrapper>
               </main>
             </SidebarProvider>
           </ThemeProvider>

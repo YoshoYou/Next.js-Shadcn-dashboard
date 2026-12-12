@@ -2,9 +2,9 @@
 
 import { CODES } from "@/lib/codes";
 import { ObservationRow } from "@/types/observation";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { DataTable } from "./data-table";
-import { columns } from "@/app/[locale]/observations/columns";
+import { getColumns } from "@/app/[locale]/observations/columns";
 import {
   Select,
   SelectContent,
@@ -17,16 +17,19 @@ import { Popover, PopoverContent, PopoverTrigger } from "./ui/popover";
 import { Button } from "./ui/button";
 import { Calendar } from "./ui/calendar";
 import { format } from "date-fns";
+import { useTranslations } from "next-intl";
 
-const options = [
-  { label: "All", value: "all" },
-  { label: "Heart Rate", value: CODES.heartRate },
-  { label: "Temperature", value: CODES.temperature },
-];
+
 
 const ObservationsTable = ({ rows }: { rows: ObservationRow[] }) => {
   const [selected, setSelected] = useState("all");
+  const t=useTranslations("Columns")
   const [range, setRange] = useState<DateRange | undefined>();
+  const options = [
+  { label: t("all_vital"), value: "all" },
+  { label: t("heart_rate"), value: CODES.heartRate },
+  { label: t("temperature"), value: CODES.temperature },
+];
 
   const filteredRows = rows.filter((row) => {
     const matchesType =
@@ -41,6 +44,7 @@ const ObservationsTable = ({ rows }: { rows: ObservationRow[] }) => {
 
     return matchesType && matchesFrom && matchesTo;
   });
+  const observationColumns=useMemo( ()=> getColumns(t),[t]);
   const handleReset = () => {
     setRange(undefined);
   };
@@ -61,7 +65,7 @@ const ObservationsTable = ({ rows }: { rows: ObservationRow[] }) => {
         </Select>
         <Popover>
           <PopoverTrigger asChild>
-            <Button variant="outline">Date</Button>
+            <Button variant="outline">{t("date")}</Button>
           </PopoverTrigger>
           <PopoverContent className="w-auto p-0" align="start">
             <Calendar
@@ -73,11 +77,11 @@ const ObservationsTable = ({ rows }: { rows: ObservationRow[] }) => {
           </PopoverContent>
         </Popover>
         <Button variant="outline" onClick={handleReset}>
-          Reset date
+         {t("reset_date")}
         </Button>
       </div>
 
-      <DataTable columns={columns} data={filteredRows} />
+      <DataTable columns={observationColumns} data={filteredRows} />
     </div>
   );
 };

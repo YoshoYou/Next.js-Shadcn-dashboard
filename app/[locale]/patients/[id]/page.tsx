@@ -9,12 +9,15 @@ import { getObsSeries } from "@/lib/vitals";
 import { CODES } from "@/lib/codes";
 import VitalChart from "@/components/VitalChart";
 import ObservationsTable from "@/components/ObservationsTable";
+import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
 type PageProps = {
   params: Promise<{ id: string }>;
 };
 export default async function Page({ params }: PageProps) {
   const { id } = await params;
+  const t = await getTranslations('Columns')
   const [patient, observations] = await Promise.all([
     getPatientById(id),
     getObservations(id),
@@ -29,14 +32,14 @@ export default async function Page({ params }: PageProps) {
       <ObservationsTable rows={rows} />
       <VitalChart
         data={heartRateData}
-        title="Heart Rate"
+        title={t("heart_rate")}
         label="heartRate"
         color="var(--chart-1)"
       />
 
       <VitalChart
         data={temperatureData}
-        title="Temperature Range"
+        title={t("temperature_range")}
         label="bodyTemperature"
         color="var(--chart-3)"
       />

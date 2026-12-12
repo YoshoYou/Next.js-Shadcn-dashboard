@@ -26,6 +26,21 @@
     "name":"Name",
     "status":"Status",
     "gender":"Gender",
-    "phone":"Phone"
+    "phone":"Phone",
+    "result":"Result",
+    "reset_date":"Reset Date",
+    "all":"All",
+    "active":"Active",
+    "inactive":"Inactive",
+    "male":"Male",
+    "female":"Female",
+    "all_vital":"All vital observations",
+    "date":"Date",
+    "heart_rate":"Heart Rate",
+    "temperature":"Temperature",
+    "next":"Next",
+    "previous":"Previous",
+    "no_result":"No Result",
+    "temperature_range":"Temperature Range"
   }
 }

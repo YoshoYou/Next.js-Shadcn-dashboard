@@ -2,7 +2,7 @@
 
 import { CODES } from "@/lib/codes";
 import { ObservationRow } from "@/types/observation";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { DataTable } from "./data-table";
 import {
   Select,
@@ -16,23 +16,25 @@ import { Popover, PopoverContent, PopoverTrigger } from "./ui/popover";
 import { Button } from "./ui/button";
 import { Calendar } from "./ui/calendar";
 import { format } from "date-fns";
-import { columns } from "@/app/[locale]/patients/columns";
+import { getColumns } from "@/app/[locale]/patients/columns";
 import { PatientRow } from "@/types/patient";
-
-const options = [
-  { label: "All", value: "all" },
-  { label: "Female", value: "female" },
-  { label: "Male", value: "male" },
-];
-const statusOptions = [
-  { label: "All", value: "all" },
-  { label: "Active", value: "active" },
-  { label: "Inactive", value: "inactive" },
-];
+import { getTranslations } from "next-intl/server";
+import { useTranslations } from "next-intl";
 
 const PatientsTable = ({ rows }: { rows: PatientRow[] }) => {
   const [selected, setSelected] = useState("all");
   const [status, setStatus] = useState("all");
+  const t = useTranslations("Columns");
+  const options = [
+    { label: t("all"), value: "all" },
+    { label: t("female"), value: "female" },
+    { label: t("male"), value: "male" },
+  ];
+  const statusOptions = [
+    { label: t("all"), value: "all" },
+    { label: t("active"), value: "active" },
+    { label: t("inactive"), value: "inactive" },
+  ];
 
   const filteredRows = rows.filter((row) => {
     const matchesGender = selected === "all" || row?.gender === selected;
@@ -41,11 +43,12 @@ const PatientsTable = ({ rows }: { rows: PatientRow[] }) => {
 
     return matchesGender && matchStatus;
   });
+  const patientsColumns = useMemo(() => getColumns(t), [t]);
 
   return (
     <div className="flex flex-col gap-3">
       <div className="flex flex-row gap-4">
-        <label htmlFor="">Gender</label>
+        <label htmlFor="">{t("gender")}</label>
         <Select value={selected} onValueChange={setSelected}>
           <SelectTrigger className="w-50">
             <SelectValue placeholder="Filter by type" />
@@ -58,7 +61,7 @@ const PatientsTable = ({ rows }: { rows: PatientRow[] }) => {
             ))}
           </SelectContent>
         </Select>
-        <label htmlFor="">Status</label>
+        <label htmlFor="">{t("status")}</label>
         <Select value={status} onValueChange={setStatus}>
           <SelectTrigger className="w-50">
             <SelectValue placeholder="Filter by type" />
@@ -73,7 +76,11 @@ const PatientsTable = ({ rows }: { rows: PatientRow[] }) => {
         </Select>
       </div>
 
-      <DataTable columns={columns} data={filteredRows} basePath="/patients" />
+      <DataTable
+        columns={patientsColumns}
+        data={filteredRows}
+        basePath="/patients"
+      />
     </div>
   );
 };

@@ -13,6 +13,7 @@ import {
 import { DataTableFeatures, features } from "./data-table-features";
 import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
+import { useTranslations } from "next-intl";
 
 interface DataTableProps<TData extends { id: string }> {
   columns: ColumnDef<DataTableFeatures, TData>[];
@@ -31,6 +32,7 @@ export function DataTable<TData extends { id: string }>({
     columns,
   });
   const router = useRouter();
+  const t = useTranslations("Columns");
 
   return (
     <div className="overflow-hidden rounded-md border">
@@ -78,7 +80,7 @@ export function DataTable<TData extends { id: string }>({
           ) : (
             <TableRow>
               <TableCell colSpan={columns.length} className="h-24 text-center">
-                No results.
+                {t("no_result")}
               </TableCell>
             </TableRow>
           )}
@@ -92,7 +94,7 @@ export function DataTable<TData extends { id: string }>({
           disabled={!table.getCanPreviousPage()}
           className="cursor-pointer"
         >
-          Previous
+          {t("previous")}
         </Button>
         <Button
           variant="outline"
@@ -101,7 +103,7 @@ export function DataTable<TData extends { id: string }>({
           disabled={!table.getCanNextPage()}
           className="cursor-pointer"
         >
-          Next
+          {t("next")}
         </Button>
       </div>
     </div>
