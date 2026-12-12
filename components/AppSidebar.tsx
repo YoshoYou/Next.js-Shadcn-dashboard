@@ -61,11 +61,11 @@ const AppSidebar = async () => {
       url: "/patients",
       icon: Heart,
     },
-    {
-      title: t("calendar"),
-      url: "/observations",
-      icon: Calendar,
-    },
+    // {
+    //   title: t("calendar"),
+    //   url: "/observations",
+    //   icon: Calendar,
+    // },
     {
       title: t("search"),
       url: "/",
