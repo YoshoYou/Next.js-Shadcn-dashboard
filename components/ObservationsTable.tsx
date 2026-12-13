@@ -4,7 +4,6 @@ import { CODES } from "@/lib/codes";
 import { ObservationRow } from "@/types/observation";
 import { useMemo, useState } from "react";
 import { DataTable } from "./data-table";
-import { getColumns } from "@/app/[locale]/observations/columns";
 import {
   Select,
   SelectContent,
@@ -18,6 +17,7 @@ import { Button } from "./ui/button";
 import { Calendar } from "./ui/calendar";
 import { format } from "date-fns";
 import { useTranslations } from "next-intl";
+import { getColumns } from "@/app/[locale]/observations/columns";
 
 
 

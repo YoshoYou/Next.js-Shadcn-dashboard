@@ -41,6 +41,7 @@
     "no_result": "لا توجد نتائج",
     "heart_rate": " معدّل نبض القلب",
     "temperature": "حرارة الجسم",
+    "loading":"جاري التحميل ....",
     "temperature_range": "معدّل الحرارة"
   }
 }
