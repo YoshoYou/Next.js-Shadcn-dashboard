@@ -41,7 +41,11 @@
     "no_result": "لا توجد نتائج",
     "heart_rate": " معدّل نبض القلب",
     "temperature": "حرارة الجسم",
-    "loading":"جاري التحميل ....",
+    "loading": "جاري التحميل ....",
     "temperature_range": "معدّل الحرارة"
+  },
+  "Metadata": {
+    "patientTitle": "سجل المريض",
+    "notFound": "المريض غير موجود"
   }
 }

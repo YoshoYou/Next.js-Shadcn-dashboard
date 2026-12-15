@@ -2,7 +2,7 @@ import { DataTable } from "@/components/data-table";
 import { PatientBanner } from "@/components/patient-banner";
 import { getObservations } from "@/lib/data/observations";
 import { getPatientById, getPatients } from "@/lib/data/patients";
-import { toObservationRow } from "@/lib/fhir-helpers";
+import { getDisplayName, toObservationRow } from "@/lib/fhir-helpers";
 import { notFound } from "next/navigation";
 import { columns } from "../observations-columns";
 import { getObsSeries } from "@/lib/vitals";
@@ -11,13 +11,27 @@ import VitalChart from "@/components/VitalChart";
 import ObservationsTable from "@/components/ObservationsTable";
 import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
+import { Metadata } from "next";
 
 type PageProps = {
-  params: Promise<{ id: string }>;
+  params: Promise<{ id: string; locale: string }>;
 };
+export async function generateMetadata({ params }: PageProps) {
+  const { id, locale } = await params;
+  const t = await getTranslations({locale,namespace:"Metadata"});
+  const patient = await getPatientById(id);
+  
+  if(!patient) {
+  return { title: t("notFound")};
+  }
+    const name = getDisplayName(patient);
+    return {title:`${t("patientTitle")} ${name}`}
+
+}
+
 export default async function Page({ params }: PageProps) {
   const { id } = await params;
-  const t = await getTranslations('Columns')
+  const t = await getTranslations("Columns");
   const [patient, observations] = await Promise.all([
     getPatientById(id),
     getObservations(id),

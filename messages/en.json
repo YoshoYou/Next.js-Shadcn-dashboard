@@ -43,5 +43,9 @@
     "no_result":"No Result",
     "loading":"Loading ....",
     "temperature_range":"Temperature Range"
+  },
+  "Metadata":{
+    "patientTitle":"Patient record",
+    "notFound":"Patient not found"
   }
 }
