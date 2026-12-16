@@ -40,6 +40,7 @@ export default async function Page({ params }: PageProps) {
   if (!patient) notFound();
   const heartRateData = getObsSeries(observations, CODES.heartRate);
   const temperatureData = getObsSeries(observations, CODES.temperature);
+  const weightData = getObsSeries(observations, CODES.weight);
   return (
     <div className="flex flex-col px-4 gap-3">
       <PatientBanner patient={patient} />
@@ -56,6 +57,12 @@ export default async function Page({ params }: PageProps) {
         title={t("temperature_range")}
         label="bodyTemperature"
         color="var(--chart-3)"
+      />
+      <VitalChart
+        data={weightData}
+        title={t("weight_range")}
+        label="bodyWeight"
+        color="var(--chart-2)"
       />
     </div>
   );

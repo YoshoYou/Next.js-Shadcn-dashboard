@@ -1,8 +1,7 @@
 import type { Observation, Patient } from "fhir/r4";
 import type { PatientRow } from "@/types/patient";
 import { ObservationRow } from "@/types/observation";
-import { CODES } from "./codes";
-
+ 
 export function getDisplayName(p: Patient): string {
   const name = p.name?.find((n) => n.use === "official") ?? p.name?.[0];
   if (name) {

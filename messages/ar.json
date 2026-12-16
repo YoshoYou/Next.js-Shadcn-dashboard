@@ -42,6 +42,8 @@
     "heart_rate": " معدّل نبض القلب",
     "temperature": "حرارة الجسم",
     "loading": "جاري التحميل ....",
+    "weight_range":"وزن الحسم",
+    "weight":"الوزن",
     "temperature_range": "معدّل الحرارة"
   },
   "Metadata": {

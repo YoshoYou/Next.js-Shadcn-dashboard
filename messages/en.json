@@ -42,6 +42,8 @@
     "previous":"Previous",
     "no_result":"No Result",
     "loading":"Loading ....",
+    "weight_range":"Body weight",
+    "weight":"Weight",
     "temperature_range":"Temperature Range"
   },
   "Metadata":{

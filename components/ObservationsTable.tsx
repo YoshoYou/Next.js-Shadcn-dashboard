@@ -29,6 +29,7 @@ const ObservationsTable = ({ rows }: { rows: ObservationRow[] }) => {
   { label: t("all_vital"), value: "all" },
   { label: t("heart_rate"), value: CODES.heartRate },
   { label: t("temperature"), value: CODES.temperature },
+  { label: t("weight"), value: CODES.weight },
 ];
 
   const filteredRows = rows.filter((row) => {
