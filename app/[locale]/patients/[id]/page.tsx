@@ -5,13 +5,14 @@ import { getPatientById, getPatients } from "@/lib/data/patients";
 import { getDisplayName, toObservationRow } from "@/lib/fhir-helpers";
 import { notFound } from "next/navigation";
 import { columns } from "../observations-columns";
-import { getObsSeries } from "@/lib/vitals";
+import { getBloodPressureSeries, getObsSeries } from "@/lib/vitals";
 import { CODES } from "@/lib/codes";
 import VitalChart from "@/components/VitalChart";
 import ObservationsTable from "@/components/ObservationsTable";
 import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { Metadata } from "next";
+import PressureChart from "@/components/PressureChart";
 
 type PageProps = {
   params: Promise<{ id: string; locale: string }>;
@@ -41,6 +42,7 @@ export default async function Page({ params }: PageProps) {
   const heartRateData = getObsSeries(observations, CODES.heartRate);
   const temperatureData = getObsSeries(observations, CODES.temperature);
   const weightData = getObsSeries(observations, CODES.weight);
+  const pressureData = getBloodPressureSeries(observations);
   return (
     <div className="flex flex-col px-4 gap-3">
       <PatientBanner patient={patient} />
@@ -63,6 +65,10 @@ export default async function Page({ params }: PageProps) {
         title={t("weight_range")}
         label="bodyWeight"
         color="var(--chart-2)"
+      />
+      <PressureChart
+        data={pressureData}
+        title={t("pressure_rate")}
       />
     </div>
   );

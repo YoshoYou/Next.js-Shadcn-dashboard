@@ -40,10 +40,13 @@
     "previous": "السابق",
     "no_result": "لا توجد نتائج",
     "heart_rate": " معدّل نبض القلب",
+    "systolic": "ضغط انبساطي",
+    "diastolic": "ضغط انقباضي",
+    "pressure_rate": "معدّل الضغط",
     "temperature": "حرارة الجسم",
     "loading": "جاري التحميل ....",
-    "weight_range":"وزن الحسم",
-    "weight":"الوزن",
+    "weight_range": "وزن الحسم",
+    "weight": "الوزن",
     "temperature_range": "معدّل الحرارة"
   },
   "Metadata": {
